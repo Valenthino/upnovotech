@@ -1,0 +1,49 @@
+{
+  "site": {
+    "name": "Up Novo Tech",
+    "url": "https://indigo-leopard-817330.hostingersite.com/",
+    "language": "fr_FR",
+    "secondary_language_entry": "/en/",
+    "currency": "XOF",
+    "whatsapp": "+226 62 37 75 59"
+  },
+  "stack": {
+    "wordpress": "7.0.3",
+    "divi": "5.9.0",
+    "woocommerce": "11.0.0"
+  },
+  "pages": {
+    "front_page": 32,
+    "shop": 13,
+    "cart": 14,
+    "checkout": 15,
+    "account": 16,
+    "computers": 35,
+    "about": 36,
+    "delivery_payment": 37,
+    "faq": 38,
+    "contact": 39,
+    "terms": 43,
+    "privacy": 45,
+    "english": 46
+  },
+  "theme_builder": {
+    "theme_builder_post": 63,
+    "global_template": 64,
+    "global_header_layout": 60,
+    "global_footer_layout": 61,
+    "product_template": 65,
+    "product_body_layout": 62
+  },
+  "menus": {
+    "primary": 23,
+    "footer": 24
+  },
+  "products": [
+    {"id": 27, "sku": "UPN-T480S", "name": "Lenovo ThinkPad T480s reconditionné"},
+    {"id": 28, "sku": "UPN-T460S", "name": "Lenovo ThinkPad T460s reconditionné"},
+    {"id": 29, "sku": "UPN-T580", "name": "Lenovo ThinkPad T580 reconditionné"},
+    {"id": 30, "sku": "UPN-T470S", "name": "Lenovo ThinkPad T470s reconditionné"},
+    {"id": 31, "sku": "UPN-T570", "name": "Lenovo ThinkPad T570 reconditionné"}
+  ]
+}
