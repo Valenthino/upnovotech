@@ -2,7 +2,7 @@
 slug: cybersecurite-commercant-minimum
 title: Sécurité numérique pour un commerçant : le minimum vital
 date: 2026-07-09 09:15:00
-category: Ouagadougou pratique
+category: Démarches et petit commerce
 tags: securite, commerce, whatsapp, mobile-money, entreprise, protection
 excerpt: Un compte WhatsApp volé, c'est votre clientèle qui reçoit des demandes d'argent en votre nom. Voici les sept mesures qui protègent l'essentiel.
 focus: sécurité numérique commerçant

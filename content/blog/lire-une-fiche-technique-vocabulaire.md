@@ -2,7 +2,7 @@
 slug: lire-une-fiche-technique-vocabulaire
 title: Lire une fiche technique : le vocabulaire qui compte vraiment
 date: 2024-09-05 09:00:00
-category: Acheter sans se tromper
+category: Comparer et négocier
 tags: guide-achat, vocabulaire, comparatif, ordinateur-portable, conseils
 excerpt: Une fiche technique aligne vingt lignes dont trois décident de votre satisfaction. Voici lesquelles, et comment lire le reste sans se laisser impressionner.
 focus: lire une fiche technique

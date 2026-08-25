@@ -2,7 +2,7 @@
 slug: petit-electromenager-ce-qui-casse
 title: Blender, mixeur, robot ménager : ce qui casse en premier
 date: 2026-04-23 09:00:00
-category: Gadgets et maison
+category: Électroménager et énergie
 tags: electromenager, cuisine, maison, reparation, equipement, cout
 excerpt: Sur un appareil de cuisine, trois pièces cassent avant toutes les autres. Savoir lesquelles change complètement le choix.
 focus: blender qui casse

@@ -2,7 +2,7 @@
 slug: double-authentification-pourquoi
 title: La double authentification : pourquoi elle compte plus que le mot de passe
 date: 2025-01-16 09:00:00
-category: Culture numérique
+category: Sécurité et vie privée
 tags: securite, culture-numerique, mots-de-passe, protection, whatsapp
 excerpt: Un mot de passe volé ne suffit plus à entrer si la double authentification est active. Voici comment l'activer là où ça compte.
 focus: double authentification

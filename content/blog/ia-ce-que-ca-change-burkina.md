@@ -2,7 +2,7 @@
 slug: ia-ce-que-ca-change-burkina
 title: L'intelligence artificielle : ce que ça change concrètement au Burkina Faso
 date: 2026-01-08 09:00:00
-category: Culture numérique
+category: Intelligence artificielle
 tags: intelligence-artificielle, culture-numerique, competences, entreprise, ouagadougou
 excerpt: Au-delà des annonces, voici ce que les outils d'IA font réellement aujourd'hui, pour qui, et ce qu'ils ne font pas.
 focus: intelligence artificielle Burkina Faso

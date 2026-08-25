@@ -2,7 +2,7 @@
 slug: lampes-kits-solaires-maison
 title: Lampes et kits solaires : ce qui vaut le coup, ce qui ne dure pas
 date: 2025-12-09 09:25:00
-category: Gadgets et maison
+category: Électroménager et énergie
 tags: solaire, electricite, maison, batterie, equipement, cout
 excerpt: L'offre va de la lampe à quelques milliers de francs au kit complet. Voici ce qui distingue un produit qui tient trois ans d'un produit qui tient trois mois.
 focus: lampe solaire

@@ -2,7 +2,7 @@
 slug: apprendre-informatique-ouagadougou
 title: Apprendre l'informatique à Ouagadougou : par où commencer sans diplôme
 date: 2025-07-03 09:00:00
-category: Culture numérique
+category: Données et compétences
 tags: culture-numerique, formation, etudiant, ouagadougou, competences, conseils
 excerpt: Il n'y a jamais eu autant de ressources gratuites et jamais autant de gens qui abandonnent au bout d'un mois. Voici un chemin réaliste.
 focus: apprendre l'informatique

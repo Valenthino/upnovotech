@@ -2,7 +2,7 @@
 slug: ecrire-un-bon-prompt
 title: Écrire une bonne consigne à une IA : la méthode en cinq points
 date: 2026-02-12 09:15:00
-category: Culture numérique
+category: Intelligence artificielle
 tags: intelligence-artificielle, culture-numerique, competences, conseils, entreprise
 excerpt: La différence entre une réponse inutile et une réponse exploitable tient presque toujours à la question posée. Voici la méthode.
 focus: écrire un bon prompt

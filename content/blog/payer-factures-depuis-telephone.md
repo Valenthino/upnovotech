@@ -2,7 +2,7 @@
 slug: payer-factures-depuis-telephone
 title: Payer ses factures depuis son téléphone : ce qui marche, ce qui piège
 date: 2025-05-01 09:00:00
-category: Ouagadougou pratique
+category: Démarches et petit commerce
 tags: mobile-money, paiement, ouagadougou, securite, culture-numerique
 excerpt: Électricité, eau, abonnements : payer depuis son téléphone fait gagner des heures. Voici la méthode sûre, et les erreurs qui coûtent cher.
 focus: payer facture mobile money

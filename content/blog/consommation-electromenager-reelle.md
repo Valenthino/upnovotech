@@ -2,7 +2,7 @@
 slug: consommation-electromenager-reelle
 title: Ventilateur, climatiseur, réfrigérateur : ce qu'ils consomment vraiment
 date: 2025-03-27 09:00:00
-category: Gadgets et maison
+category: Électroménager et énergie
 tags: electricite, electromenager, cout, equipement, maison
 excerpt: Trois appareils, trois ordres de grandeur complètement différents. Voici comment lire une étiquette et calculer avant d'acheter.
 focus: consommation électroménager

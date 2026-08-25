@@ -2,7 +2,7 @@
 slug: comparer-deux-annonces-grille
 title: Comparer deux annonces : la grille en dix lignes
 date: 2024-10-17 09:15:00
-category: Acheter sans se tromper
+category: Comparer et négocier
 tags: guide-achat, comparatif, arnaque, verification, prix
 excerpt: Deux annonces, deux prix, et l'impression de comparer des pommes et des mangues. Voici la grille qui les remet côte à côte.
 focus: comparer deux annonces

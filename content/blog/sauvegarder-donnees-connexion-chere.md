@@ -2,7 +2,7 @@
 slug: sauvegarder-donnees-connexion-chere
 title: Sauvegarder ses données quand la connexion coûte cher
 date: 2024-12-26 09:00:00
-category: Culture numérique
+category: Données et compétences
 tags: sauvegarde, culture-numerique, internet, securite, entretien
 excerpt: La sauvegarde automatique dans le cloud suppose un forfait illimité. Voici comment protéger ses données quand chaque mégaoctet se paie.
 focus: sauvegarder ses données

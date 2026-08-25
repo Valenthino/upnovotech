@@ -2,7 +2,7 @@
 slug: cloud-disque-dur-cle-usb-ou-mettre-quoi
 title: Cloud, disque dur, clé USB : où mettre quoi
 date: 2025-01-21 09:25:00
-category: Culture numérique
+category: Données et compétences
 tags: sauvegarde, culture-numerique, stockage, entretien, organisation
 excerpt: Chaque support a un usage pour lequel il est le bon, et deux pour lesquels il est le mauvais. Voici la répartition qui évite les pertes.
 focus: cloud ou disque dur

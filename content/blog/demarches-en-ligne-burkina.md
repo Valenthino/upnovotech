@@ -2,7 +2,7 @@
 slug: demarches-en-ligne-burkina
 title: Démarches en ligne : la méthode qui évite les mauvaises surprises
 date: 2026-07-02 09:00:00
-category: Ouagadougou pratique
+category: Démarches et petit commerce
 tags: ouagadougou, culture-numerique, securite, organisation, verification
 excerpt: De plus en plus de services se font depuis un téléphone. Voici comment vérifier qu'un site est officiel et comment ne rien perdre en route.
 focus: démarches en ligne Burkina Faso

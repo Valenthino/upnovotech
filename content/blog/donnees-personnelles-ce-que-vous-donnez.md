@@ -2,7 +2,7 @@
 slug: donnees-personnelles-ce-que-vous-donnez
 title: Vos données personnelles : ce que vous donnez sans le savoir
 date: 2025-05-22 09:15:00
-category: Culture numérique
+category: Sécurité et vie privée
 tags: securite, culture-numerique, confidentialite, protection, telephone
 excerpt: Une application gratuite se paie autrement. Voici ce qui part réellement de votre téléphone, et les réglages qui limitent la casse.
 focus: données personnelles téléphone

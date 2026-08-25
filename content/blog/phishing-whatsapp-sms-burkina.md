@@ -2,7 +2,7 @@
 slug: phishing-whatsapp-sms-burkina
 title: Les faux messages sur WhatsApp et par SMS : les six formes courantes au Burkina
 date: 2024-10-31 09:20:00
-category: Culture numérique
+category: Sécurité et vie privée
 tags: securite, arnaque, whatsapp, mobile-money, culture-numerique, protection
 excerpt: Un lien, un code à renvoyer, un ami en difficulté. Les six scénarios qui reviennent, et le réflexe unique qui les neutralise tous.
 focus: faux message WhatsApp

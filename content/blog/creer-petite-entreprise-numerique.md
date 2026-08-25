@@ -2,7 +2,7 @@
 slug: creer-petite-entreprise-numerique
 title: Lancer une petite activité numérique à Ouagadougou : les outils de départ
 date: 2026-05-28 09:00:00
-category: Ouagadougou pratique
+category: Démarches et petit commerce
 tags: entreprise, ouagadougou, equipement, commerce, organisation, budget
 excerpt: Ce qu'il faut réellement pour démarrer, dans quel ordre, et tout ce dont on peut se passer les six premiers mois.
 focus: lancer une activité numérique

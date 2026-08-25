@@ -2,7 +2,7 @@
 slug: wifi-partage-dans-une-cour
 title: Partager une connexion dans une cour : la méthode qui évite les disputes
 date: 2025-05-13 09:20:00
-category: Ouagadougou pratique
+category: Électricité et connexion
 tags: internet, wi-fi, ouagadougou, routeur, cout, organisation
 excerpt: Partager un abonnement à plusieurs divise la facture. Mal organisé, cela crée des lenteurs, des impayés et des fâcheries. Voici comment faire.
 focus: partager connexion internet

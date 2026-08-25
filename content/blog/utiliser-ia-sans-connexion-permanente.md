@@ -2,7 +2,7 @@
 slug: utiliser-ia-sans-connexion-permanente
 title: Utiliser l'IA quand la connexion est chère ou intermittente
 date: 2026-08-18 09:10:00
-category: Culture numérique
+category: Intelligence artificielle
 tags: intelligence-artificielle, internet, culture-numerique, cout, competences
 excerpt: Les outils d'IA supposent une connexion. Voici comment travailler efficacement avec un forfait compté et un réseau capricieux.
 focus: IA sans connexion

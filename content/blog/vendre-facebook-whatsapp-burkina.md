@@ -2,7 +2,7 @@
 slug: vendre-facebook-whatsapp-burkina
 title: Vendre sur Facebook et WhatsApp : ce qui marche vraiment
 date: 2025-08-28 09:15:00
-category: Ouagadougou pratique
+category: Démarches et petit commerce
 tags: commerce, whatsapp, ouagadougou, photo, confiance, entreprise
 excerpt: Presque tout le commerce en ligne passe ici par deux applications. Voici les pratiques qui font la différence entre une page morte et un commerce qui vit.
 focus: vendre sur WhatsApp

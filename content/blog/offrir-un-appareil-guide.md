@@ -2,7 +2,7 @@
 slug: offrir-un-appareil-guide
 title: Offrir un appareil : le guide pour ne pas se tromper
 date: 2025-12-25 09:00:00
-category: Acheter sans se tromper
+category: Comparer et négocier
 tags: cadeau, guide-achat, budget, telephone, accessoires, garantie
 excerpt: Un cadeau technique mal choisi finit dans un tiroir. Voici les questions à se poser, et les valeurs sûres par budget.
 focus: offrir un appareil high-tech

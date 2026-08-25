@@ -2,7 +2,7 @@
 slug: camera-surveillance-maison
 title: Caméra de surveillance à la maison : ce que ça demande réellement
 date: 2025-10-23 09:15:00
-category: Gadgets et maison
+category: Électroménager et énergie
 tags: securite, camera, maison, internet, equipement, electricite
 excerpt: Une caméra connectée suppose du courant, de la connexion et du stockage. Voici le calcul complet avant d'acheter.
 focus: caméra de surveillance maison

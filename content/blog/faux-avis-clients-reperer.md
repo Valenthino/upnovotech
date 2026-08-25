@@ -2,7 +2,7 @@
 slug: faux-avis-clients-reperer
 title: Les faux avis clients : comment les repérer en une minute
 date: 2025-02-11 09:30:00
-category: Acheter sans se tromper
+category: Comparer et négocier
 tags: arnaque, achat-en-ligne, confiance, verification, guide-achat
 excerpt: Cinq étoiles ne veulent rien dire quand on peut les acheter. Voici les signes qui distinguent un avis réel d'un avis fabriqué.
 focus: faux avis clients

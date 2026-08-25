@@ -2,7 +2,7 @@
 slug: refrigerateur-congelateur-choisir-durer
 title: Réfrigérateur et congélateur : choisir un modèle qui tient sous notre climat
 date: 2026-06-18 09:05:00
-category: Gadgets et maison
+category: Électroménager et énergie
 tags: electromenager, maison, electricite, entretien, equipement, guide-achat
 excerpt: Un réfrigérateur conçu pour un climat tempéré souffre ici. Voici la mention à chercher sur l'étiquette et les gestes qui doublent sa durée de vie.
 focus: choisir un réfrigérateur

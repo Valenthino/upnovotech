@@ -2,7 +2,7 @@
 slug: importer-un-appareil-couts-reels
 title: Importer un appareil : le calcul complet avant de commander
 date: 2026-07-23 09:20:00
-category: Acheter sans se tromper
+category: Comparer et négocier
 tags: importation, prix, guide-achat, garantie, cout, verification
 excerpt: Le prix affiché sur un site étranger n'est pas le prix payé. Voici les six lignes à ajouter, et les risques qui ne se chiffrent pas.
 focus: importer un appareil

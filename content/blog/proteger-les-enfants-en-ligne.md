@@ -2,7 +2,7 @@
 slug: proteger-les-enfants-en-ligne
 title: Protéger les enfants en ligne : les réglages et les conversations
 date: 2026-08-20 09:15:00
-category: Culture numérique
+category: Sécurité et vie privée
 tags: securite, famille, culture-numerique, protection, telephone, conseils
 excerpt: Les réglages font une partie du travail. Le reste tient à trois conversations qu'aucun filtre ne remplace.
 focus: protéger les enfants en ligne

@@ -2,7 +2,7 @@
 slug: trouver-bon-reparateur-ouagadougou
 title: Trouver un bon réparateur à Ouagadougou : les questions qui départagent
 date: 2026-08-13 09:00:00
-category: Ouagadougou pratique
+category: Démarches et petit commerce
 tags: reparation, ouagadougou, verification, garantie, pieces-detachees, confiance
 excerpt: Un mauvais réparateur transforme une petite panne en appareil mort. Voici les six questions à poser avant de laisser son matériel.
 focus: réparateur informatique Ouagadougou

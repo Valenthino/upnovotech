@@ -2,7 +2,7 @@
 slug: marchander-sans-se-faire-avoir
 title: Marchander un appareil : ce que le prix cache
 date: 2025-04-15 09:10:00
-category: Acheter sans se tromper
+category: Comparer et négocier
 tags: prix, marche, guide-achat, budget, negociation, verification
 excerpt: Obtenir 15 % de remise sur un appareil défectueux n'est pas une bonne affaire. Voici sur quoi négocier, et sur quoi ne jamais céder.
 focus: marchander un appareil

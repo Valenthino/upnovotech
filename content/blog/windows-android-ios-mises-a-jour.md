@@ -2,7 +2,7 @@
 slug: windows-android-ios-mises-a-jour
 title: Mises à jour : lesquelles font vraiment quelque chose
 date: 2025-01-02 09:15:00
-category: Culture numérique
+category: Données et compétences
 tags: mise-a-jour, securite, culture-numerique, windows-11, android, entretien
 excerpt: Toutes les mises à jour ne se valent pas. Certaines protègent, d'autres ralentissent une vieille machine. Voici comment les distinguer.
 focus: mises à jour de sécurité

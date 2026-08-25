@@ -2,7 +2,7 @@
 slug: reconnaitre-image-generee-ia
 title: Fausses images et voix clonées : reconnaître un contenu généré
 date: 2026-02-19 09:25:00
-category: Culture numérique
+category: Intelligence artificielle
 tags: intelligence-artificielle, securite, culture-numerique, arnaque, verification, protection
 excerpt: Une photo ne prouve plus rien, et une voix au téléphone non plus. Voici les signes qui restent, et la méthode qui ne dépend pas d'eux.
 focus: reconnaître image générée par IA

@@ -2,7 +2,7 @@
 slug: mots-de-passe-methode-simple
 title: Mots de passe : la méthode qui tient dans la tête
 date: 2024-09-19 09:10:00
-category: Culture numérique
+category: Sécurité et vie privée
 tags: securite, mots-de-passe, culture-numerique, protection, conseils
 excerpt: Vous avez quinze comptes et trois mots de passe. Voici la méthode qui protège l'essentiel sans rien apprendre par cœur.
 focus: mot de passe sécurisé

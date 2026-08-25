@@ -2,7 +2,7 @@
 slug: assistants-ia-a-quoi-servent
 title: ChatGPT, Gemini, Claude, Perplexity : lequel pour quel usage
 date: 2026-01-22 09:20:00
-category: Culture numérique
+category: Intelligence artificielle
 tags: intelligence-artificielle, culture-numerique, comparatif, competences, conseils
 excerpt: Quatre noms qui reviennent partout, quatre outils qui ne font pas exactement la même chose. Voici comment les départager.
 focus: assistants IA comparatif

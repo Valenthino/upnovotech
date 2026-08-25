@@ -2,7 +2,7 @@
 slug: freelance-informatique-ouagadougou
 title: Travailler en indépendant dans le numérique depuis Ouagadougou
 date: 2026-05-14 09:20:00
-category: Culture numérique
+category: Données et compétences
 tags: freelance, culture-numerique, entreprise, competences, ouagadougou, paiement
 excerpt: C'est possible, ce n'est pas simple, et les obstacles ne sont pas ceux qu'on croit. Voici l'état réel des choses.
 focus: freelance informatique Ouagadougou
