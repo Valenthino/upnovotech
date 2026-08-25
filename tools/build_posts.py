@@ -232,6 +232,42 @@ IMAGES = {
 }
 
 
+# Slugs des articles deja publies sur le blog, releves sur le site.
+# Regenerer avec : wp post list --post_type=post --field=post_name
+PUBLISHED_SLUGS = {
+    line.strip()
+    for line in open(os.path.join(ROOT, "content", "published-slugs.txt"), encoding="utf-8")
+    if line.strip()
+}
+
+
+# Pages et rubriques boutique auxquelles les articles peuvent renvoyer.
+KNOWN_PATHS = {
+    "/blog/", "/boutique/", "/a-propos/", "/contact/", "/faq/", "/retours-garantie/",
+    "/livraison-paiement/", "/conditions-vente/", "/confidentialite/",
+    "/product-category/ordinateurs-reconditionnes/", "/product-category/iphone-reconditionnes/",
+}
+
+
+def check_internal_links(posts: list[dict]) -> None:
+    """Verifie que chaque lien interne pointe vers un article ou une page qui existe."""
+    known = PUBLISHED_SLUGS | {post["slug"] for post in posts}
+    broken: list[str] = []
+
+    for post in posts:
+        for url in re.findall(r'href="(https://upnovotech\.com[^"]*)"', post["content"]):
+            path = url[len("https://upnovotech.com"):]
+            match = re.fullmatch(r"/blog/([^/]+)/", path)
+            if match:
+                if match.group(1) not in known:
+                    broken.append("%s -> %s" % (post["slug"], path))
+            elif path not in KNOWN_PATHS:
+                broken.append("%s -> %s" % (post["slug"], path))
+
+    if broken:
+        raise SystemExit("Liens internes cassés :\n  " + "\n  ".join(broken))
+
+
 def main() -> int:
     paths = sorted(
         os.path.join(SRC_DIR, name) for name in os.listdir(SRC_DIR) if name.endswith(".md")
@@ -247,6 +283,8 @@ def main() -> int:
     clashes = {date for date in dates if dates.count(date) > 1}
     if clashes:
         raise SystemExit("Dates en double : %s" % sorted(clashes))
+
+    check_internal_links(posts)
 
     os.makedirs(os.path.dirname(OUT_FILE), exist_ok=True)
     with open(OUT_FILE, "w", encoding="utf-8") as handle:

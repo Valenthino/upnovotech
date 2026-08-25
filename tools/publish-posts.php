@@ -20,7 +20,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 /**
  * Auteur de tous les articles du blog : le compte administrateur Up Novo Tech.
  */
-const UPNOVO_BLOG_AUTHOR_ID = 5;
+if ( ! defined( 'UPNOVO_BLOG_AUTHOR_ID' ) ) {
+	define( 'UPNOVO_BLOG_AUTHOR_ID', 5 );
+}
 
 /**
  * Importe un lot d'articles decrit par le bundle JSON.
