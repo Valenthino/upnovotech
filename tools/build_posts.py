@@ -249,6 +249,33 @@ KNOWN_PATHS = {
 }
 
 
+# Le blog suit une taxonomie a deux niveaux : ces categories racines servent de
+# silos et ne portent aucun article. Les articles vont toujours dans une feuille.
+SILO_CATEGORIES = {
+    "Acheter sans se tromper",
+    "Batterie et entretien",
+    "Culture numérique",
+    "Gadgets et maison",
+    "Ordinateurs",
+    "Ouagadougou pratique",
+    "Téléphones et iPhone",
+}
+
+
+def check_categories(posts: list[dict]) -> None:
+    """Refuse un article range directement dans une categorie racine."""
+    fautifs = [
+        "%s -> %s" % (post["slug"], post["category"])
+        for post in posts
+        if post["category"] in SILO_CATEGORIES
+    ]
+    if fautifs:
+        raise SystemExit(
+            "Categories racines interdites (ranger dans une feuille) :\n  "
+            + "\n  ".join(fautifs)
+        )
+
+
 def check_internal_links(posts: list[dict]) -> None:
     """Verifie que chaque lien interne pointe vers un article ou une page qui existe."""
     known = PUBLISHED_SLUGS | {post["slug"] for post in posts}
@@ -287,6 +314,7 @@ def main() -> int:
     if clashes:
         raise SystemExit("Dates en double : %s" % sorted(clashes))
 
+    check_categories(posts)
     check_internal_links(posts)
 
     os.makedirs(os.path.dirname(OUT_FILE), exist_ok=True)
