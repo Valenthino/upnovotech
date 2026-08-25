@@ -723,3 +723,155 @@
 .upn-i {
 	flex: 0 0 auto;
 }
+
+/* ==========================================================================
+   8. Pied de page
+
+   Le pied de page precedent empilait une bande de reassurance en 4 colonnes
+   puis un bloc de liens en 4 colonnes : sur telephone cela faisait sept
+   ecrans de defilement avant d'atteindre le copyright. Ici, deux colonnes
+   seulement (marque / liens), et les deux listes de liens restent cote a
+   cote meme sur telephone pour que le pied reste court.
+   ========================================================================== */
+
+.wd-footer .main-footer {
+	padding-top: 0;
+	padding-bottom: 0;
+}
+
+.upn-footer-brand .wd-block-image {
+	margin-bottom: 12px;
+}
+
+.upn-footer-brand .wd-block-image img {
+	width: 132px;
+	height: auto;
+}
+
+.upn-footer-line {
+	margin: 0 0 12px;
+	max-width: 34rem;
+	font-size: 13.5px;
+	line-height: 1.55;
+	opacity: .8;
+}
+
+.upn-footer-contact {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	margin: 0;
+	font-size: 13.5px;
+	line-height: 1.5;
+}
+
+.upn-footer-contact a {
+	font-weight: 600;
+}
+
+.upn-footer-contact span {
+	opacity: .72;
+}
+
+/* Les deux listes cote a cote a l'interieur de la colonne de droite. */
+.upn-footer-links {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 16px 24px;
+	align-content: start;
+}
+
+.upn-footer-links .wp-block-wd-menu-list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.upn-footer-links .wp-block-wd-menu-list > li {
+	list-style: none;
+}
+
+.upn-footer-links .sub-sub-menu {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.upn-footer-h {
+	display: block;
+	margin-bottom: 8px;
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: .09em;
+	text-transform: uppercase;
+	opacity: .55;
+}
+
+.upn-footer-links .wp-block-wd-menu-list-item {
+	margin: 0;
+	list-style: none;
+}
+
+.upn-footer-links .wp-block-wd-menu-list-item a {
+	display: block;
+	padding: 3px 0;
+	font-size: 13.5px;
+	line-height: 1.45;
+}
+
+/* Le copyright : une seule ligne, pas deux blocs qui se chevauchent.
+   La specificite est doublee parce que footer-base.css, charge dans le pied
+   de page donc apres cette feuille, pose padding-block: 20px. */
+.wd-footer .wd-copyrights {
+	padding-block: 12px;
+	font-size: 12.5px;
+}
+
+.wd-footer .wd-copyrights .upn-pay {
+	opacity: .7;
+}
+
+@media (min-width: 1025px) {
+
+	.upn-footer-links {
+		padding-left: 8%;
+	}
+}
+
+@media (max-width: 1024px) {
+
+	.upn-footer-brand {
+		margin-bottom: 22px;
+	}
+}
+
+@media (max-width: 767px) {
+
+	.wd-footer .wd-copyrights .wd-grid-g {
+		gap: 4px;
+		text-align: center;
+	}
+
+	.upn-footer-brand .wd-block-image img {
+		width: 116px;
+	}
+
+	.upn-footer-line,
+	.upn-footer-contact,
+	.upn-footer-links .wp-block-wd-menu-list-item a {
+		font-size: 13px;
+	}
+
+	.upn-footer-brand {
+		margin-bottom: 18px;
+	}
+
+	.upn-footer-links {
+		gap: 14px 18px;
+	}
+
+	/* La barre d'action collee en bas masque la fin du pied de page. */
+	.upn-has-bottom-bar .wd-footer .wd-copyrights {
+		padding-bottom: 18px;
+	}
+}

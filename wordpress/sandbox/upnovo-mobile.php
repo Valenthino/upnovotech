@@ -40,12 +40,8 @@ function upnovo_mobile_enqueue(): void {
 	list( $js, $js_ver ) = upnovo_mobile_asset( 'upnovo-mobile.js' );
 	wp_enqueue_script( 'upnovo-mobile', $js, array(), $js_ver, true );
 
-	// La feuille des articles ne sert que sur le blog : inutile de la charger
-	// sur une fiche produit ou au paiement.
-	if ( is_singular( 'post' ) || is_home() || is_archive() || is_search() ) {
-		list( $blog, $blog_ver ) = upnovo_mobile_asset( 'upnovo-blog.css' );
-		wp_enqueue_style( 'upnovo-blog', $blog, array( 'upnovo-mobile' ), $blog_ver );
-	}
+	// La feuille des articles est chargee par upnovo-blog.php, qui sait sur
+	// quelles vues elle sert.
 }
 add_action( 'wp_enqueue_scripts', 'upnovo_mobile_enqueue', 10040 );
 
@@ -368,6 +364,98 @@ function upnovo_mobile_quick_add(): void {
 	);
 }
 add_action( 'woocommerce_before_shop_loop_item_title', 'upnovo_mobile_quick_add', 25 );
+
+/* -------------------------------------------------------------------------
+ * Deux gestes distincts sur la carte produit
+ * ---------------------------------------------------------------------- */
+
+/**
+ * La carte propose deux actions qui ne servent pas la meme intention :
+ *
+ * - la pastille « + » ajoute au panier sans quitter la page. Le client continue
+ *   de parcourir la boutique et accumule ;
+ * - le bouton « Commander » ajoute au panier puis emmene directement au
+ *   paiement. Le client a decide, il ne veut pas passer par le panier.
+ *
+ * Le drapeau upn_commander distingue les deux au moment de la redirection.
+ */
+const UPNOVO_ORDER_FLAG = 'upn_commander';
+
+/**
+ * « Ajouter au panier » decrit un rangement ; « Commander » decrit une
+ * intention. Sur une carte, c'est la seconde qui correspond au geste.
+ */
+function upnovo_mobile_order_text( $text, $product = null ) {
+	if ( is_admin() || ! $product instanceof WC_Product ) {
+		return $text;
+	}
+
+	if ( ! $product->is_type( 'simple' ) || ! $product->is_purchasable() || ! $product->is_in_stock() ) {
+		return $text;
+	}
+
+	if ( function_exists( 'upnovo_wm_is_orderable' ) && ! upnovo_wm_is_orderable( $product ) ) {
+		return $text;
+	}
+
+	return 'Commander';
+}
+add_filter( 'woocommerce_product_add_to_cart_text', 'upnovo_mobile_order_text', 30, 2 );
+
+/**
+ * Le bouton de la carte porte le drapeau et perd la classe AJAX : il faut un
+ * vrai chargement de page pour arriver au paiement.
+ */
+function upnovo_mobile_order_button( $html, $product ) {
+	if ( ! $product instanceof WC_Product ) {
+		return $html;
+	}
+
+	if ( ! $product->is_type( 'simple' ) || ! $product->is_purchasable() || ! $product->is_in_stock() ) {
+		return $html;
+	}
+
+	if ( function_exists( 'upnovo_wm_is_orderable' ) && ! upnovo_wm_is_orderable( $product ) ) {
+		return $html;
+	}
+
+	$url = add_query_arg( UPNOVO_ORDER_FLAG, '1', $product->add_to_cart_url() );
+
+	return sprintf(
+		'<a href="%1$s" data-quantity="1" class="button product_type_simple upn-order-btn" data-product_id="%2$d" data-product_sku="%3$s" rel="nofollow">%4$s</a>',
+		esc_url( $url ),
+		(int) $product->get_id(),
+		esc_attr( $product->get_sku() ),
+		esc_html( $product->add_to_cart_text() )
+	);
+}
+add_filter( 'woocommerce_loop_add_to_cart_link', 'upnovo_mobile_order_button', 40, 2 );
+
+/**
+ * Apres l'ajout, « Commander » va au paiement. Sans le drapeau, rien ne change :
+ * la pastille « + » et la fiche produit gardent leur comportement.
+ */
+function upnovo_mobile_order_redirect( $url ) {
+	if ( empty( $_REQUEST[ UPNOVO_ORDER_FLAG ] ) ) { // phpcs:ignore WordPress.Security.NonceVerification
+		return $url;
+	}
+
+	return wc_get_checkout_url();
+}
+add_filter( 'woocommerce_add_to_cart_redirect', 'upnovo_mobile_order_redirect', 20 );
+
+/**
+ * « Article ajoute au panier. Voir le panier » n'a pas de sens quand on arrive
+ * deja sur la page de paiement : le message annonce l'etape suivante.
+ */
+function upnovo_mobile_order_notice( $message, $products = array() ) {
+	if ( empty( $_REQUEST[ UPNOVO_ORDER_FLAG ] ) ) { // phpcs:ignore WordPress.Security.NonceVerification
+		return $message;
+	}
+
+	return 'Votre article est dans le panier. Renseignez la livraison ci-dessous : vous v&eacute;rifiez l\'appareil avant de payer.';
+}
+add_filter( 'wc_add_to_cart_message_html', 'upnovo_mobile_order_notice', 20, 2 );
 
 /* -------------------------------------------------------------------------
  * Banniere UpNovo
