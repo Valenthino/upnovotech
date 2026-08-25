@@ -119,7 +119,9 @@ function upnovo_publish_blog_bundle( $bundle_path, $dry_run = false ) {
 		update_post_meta( $post_id, '_yoast_wpseo_meta-robots-nofollow', '0' );
 
 		// Trace de provenance : utile pour rejouer ou nettoyer un import.
-		update_post_meta( $post_id, '_upnovo_blog_source', $slug . '.md' );
+		// Cle distincte de _upnovo_blog_source, deja utilisee sur ce site pour
+		// stocker le Markdown complet des articles anterieurs.
+		update_post_meta( $post_id, '_upnovo_blog_import', $slug . '.md' );
 
 		$report[ $existing ? 'updated' : 'created' ][] = $slug . ' #' . $post_id;
 	}
