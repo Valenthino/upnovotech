@@ -86,7 +86,7 @@
    "slug": "apprendre-informatique-ouagadougou",
    "title": "Apprendre l'informatique à Ouagadougou : par où commencer sans diplôme",
    "date": "2025-07-03 09:00:00",
-   "category": "Culture numérique",
+   "category": "Données et compétences",
    "tags": [
     "culture-numerique",
     "formation",
@@ -127,7 +127,7 @@
    "slug": "assistants-ia-a-quoi-servent",
    "title": "ChatGPT, Gemini, Claude, Perplexity : lequel pour quel usage",
    "date": "2026-01-22 09:20:00",
-   "category": "Culture numérique",
+   "category": "Intelligence artificielle",
    "tags": [
     "intelligence-artificielle",
     "culture-numerique",
@@ -249,7 +249,7 @@
    "slug": "camera-surveillance-maison",
    "title": "Caméra de surveillance à la maison : ce que ça demande réellement",
    "date": "2025-10-23 09:15:00",
-   "category": "Gadgets et maison",
+   "category": "Électroménager et énergie",
    "tags": [
     "securite",
     "camera",
@@ -331,7 +331,7 @@
    "slug": "cloud-disque-dur-cle-usb-ou-mettre-quoi",
    "title": "Cloud, disque dur, clé USB : où mettre quoi",
    "date": "2025-01-21 09:25:00",
-   "category": "Culture numérique",
+   "category": "Données et compétences",
    "tags": [
     "sauvegarde",
     "culture-numerique",
@@ -371,7 +371,7 @@
    "slug": "comparer-deux-annonces-grille",
    "title": "Comparer deux annonces : la grille en dix lignes",
    "date": "2024-10-17 09:15:00",
-   "category": "Acheter sans se tromper",
+   "category": "Comparer et négocier",
    "tags": [
     "guide-achat",
     "comparatif",
@@ -411,7 +411,7 @@
    "slug": "consommation-electromenager-reelle",
    "title": "Ventilateur, climatiseur, réfrigérateur : ce qu'ils consomment vraiment",
    "date": "2025-03-27 09:00:00",
-   "category": "Gadgets et maison",
+   "category": "Électroménager et énergie",
    "tags": [
     "electricite",
     "electromenager",
@@ -451,7 +451,7 @@
    "slug": "creer-petite-entreprise-numerique",
    "title": "Lancer une petite activité numérique à Ouagadougou : les outils de départ",
    "date": "2026-05-28 09:00:00",
-   "category": "Ouagadougou pratique",
+   "category": "Démarches et petit commerce",
    "tags": [
     "entreprise",
     "ouagadougou",
@@ -492,7 +492,7 @@
    "slug": "cybersecurite-commercant-minimum",
    "title": "Sécurité numérique pour un commerçant : le minimum vital",
    "date": "2026-07-09 09:15:00",
-   "category": "Ouagadougou pratique",
+   "category": "Démarches et petit commerce",
    "tags": [
     "securite",
     "commerce",
@@ -533,7 +533,7 @@
    "slug": "demarches-en-ligne-burkina",
    "title": "Démarches en ligne : la méthode qui évite les mauvaises surprises",
    "date": "2026-07-02 09:00:00",
-   "category": "Ouagadougou pratique",
+   "category": "Démarches et petit commerce",
    "tags": [
     "ouagadougou",
     "culture-numerique",
@@ -614,7 +614,7 @@
    "slug": "donnees-personnelles-ce-que-vous-donnez",
    "title": "Vos données personnelles : ce que vous donnez sans le savoir",
    "date": "2025-05-22 09:15:00",
-   "category": "Culture numérique",
+   "category": "Sécurité et vie privée",
    "tags": [
     "securite",
     "culture-numerique",
@@ -654,7 +654,7 @@
    "slug": "double-authentification-pourquoi",
    "title": "La double authentification : pourquoi elle compte plus que le mot de passe",
    "date": "2025-01-16 09:00:00",
-   "category": "Culture numérique",
+   "category": "Sécurité et vie privée",
    "tags": [
     "securite",
     "culture-numerique",
@@ -817,7 +817,7 @@
    "slug": "ecrire-un-bon-prompt",
    "title": "Écrire une bonne consigne à une IA : la méthode en cinq points",
    "date": "2026-02-12 09:15:00",
-   "category": "Culture numérique",
+   "category": "Intelligence artificielle",
    "tags": [
     "intelligence-artificielle",
     "culture-numerique",
@@ -898,7 +898,7 @@
    "slug": "faux-avis-clients-reperer",
    "title": "Les faux avis clients : comment les repérer en une minute",
    "date": "2025-02-11 09:30:00",
-   "category": "Acheter sans se tromper",
+   "category": "Comparer et négocier",
    "tags": [
     "arnaque",
     "achat-en-ligne",
@@ -938,7 +938,7 @@
    "slug": "freelance-informatique-ouagadougou",
    "title": "Travailler en indépendant dans le numérique depuis Ouagadougou",
    "date": "2026-05-14 09:20:00",
-   "category": "Culture numérique",
+   "category": "Données et compétences",
    "tags": [
     "freelance",
     "culture-numerique",
@@ -1020,7 +1020,7 @@
    "slug": "ia-ce-que-ca-change-burkina",
    "title": "L'intelligence artificielle : ce que ça change concrètement au Burkina Faso",
    "date": "2026-01-08 09:00:00",
-   "category": "Culture numérique",
+   "category": "Intelligence artificielle",
    "tags": [
     "intelligence-artificielle",
     "culture-numerique",
@@ -1060,7 +1060,7 @@
    "slug": "importer-un-appareil-couts-reels",
    "title": "Importer un appareil : le calcul complet avant de commander",
    "date": "2026-07-23 09:20:00",
-   "category": "Acheter sans se tromper",
+   "category": "Comparer et négocier",
    "tags": [
     "importation",
     "prix",
@@ -1101,7 +1101,7 @@
    "slug": "lampes-kits-solaires-maison",
    "title": "Lampes et kits solaires : ce qui vaut le coup, ce qui ne dure pas",
    "date": "2025-12-09 09:25:00",
-   "category": "Gadgets et maison",
+   "category": "Électroménager et énergie",
    "tags": [
     "solaire",
     "electricite",
@@ -1183,7 +1183,7 @@
    "slug": "lire-une-fiche-technique-vocabulaire",
    "title": "Lire une fiche technique : le vocabulaire qui compte vraiment",
    "date": "2024-09-05 09:00:00",
-   "category": "Acheter sans se tromper",
+   "category": "Comparer et négocier",
    "tags": [
     "guide-achat",
     "vocabulaire",
@@ -1223,7 +1223,7 @@
    "slug": "marchander-sans-se-faire-avoir",
    "title": "Marchander un appareil : ce que le prix cache",
    "date": "2025-04-15 09:10:00",
-   "category": "Acheter sans se tromper",
+   "category": "Comparer et négocier",
    "tags": [
     "prix",
     "marche",
@@ -1305,7 +1305,7 @@
    "slug": "mots-de-passe-methode-simple",
    "title": "Mots de passe : la méthode qui tient dans la tête",
    "date": "2024-09-19 09:10:00",
-   "category": "Culture numérique",
+   "category": "Sécurité et vie privée",
    "tags": [
     "securite",
     "mots-de-passe",
@@ -1345,7 +1345,7 @@
    "slug": "offrir-un-appareil-guide",
    "title": "Offrir un appareil : le guide pour ne pas se tromper",
    "date": "2025-12-25 09:00:00",
-   "category": "Acheter sans se tromper",
+   "category": "Comparer et négocier",
    "tags": [
     "cadeau",
     "guide-achat",
@@ -1509,7 +1509,7 @@
    "slug": "payer-factures-depuis-telephone",
    "title": "Payer ses factures depuis son téléphone : ce qui marche, ce qui piège",
    "date": "2025-05-01 09:00:00",
-   "category": "Ouagadougou pratique",
+   "category": "Démarches et petit commerce",
    "tags": [
     "mobile-money",
     "paiement",
@@ -1549,7 +1549,7 @@
    "slug": "petit-electromenager-ce-qui-casse",
    "title": "Blender, mixeur, robot ménager : ce qui casse en premier",
    "date": "2026-04-23 09:00:00",
-   "category": "Gadgets et maison",
+   "category": "Électroménager et énergie",
    "tags": [
     "electromenager",
     "cuisine",
@@ -1590,7 +1590,7 @@
    "slug": "phishing-whatsapp-sms-burkina",
    "title": "Les faux messages sur WhatsApp et par SMS : les six formes courantes au Burkina",
    "date": "2024-10-31 09:20:00",
-   "category": "Culture numérique",
+   "category": "Sécurité et vie privée",
    "tags": [
     "securite",
     "arnaque",
@@ -1754,7 +1754,7 @@
    "slug": "proteger-les-enfants-en-ligne",
    "title": "Protéger les enfants en ligne : les réglages et les conversations",
    "date": "2026-08-20 09:15:00",
-   "category": "Culture numérique",
+   "category": "Sécurité et vie privée",
    "tags": [
     "securite",
     "famille",
@@ -1795,7 +1795,7 @@
    "slug": "reconnaitre-image-generee-ia",
    "title": "Fausses images et voix clonées : reconnaître un contenu généré",
    "date": "2026-02-19 09:25:00",
-   "category": "Culture numérique",
+   "category": "Intelligence artificielle",
    "tags": [
     "intelligence-artificielle",
     "securite",
@@ -1836,7 +1836,7 @@
    "slug": "refrigerateur-congelateur-choisir-durer",
    "title": "Réfrigérateur et congélateur : choisir un modèle qui tient sous notre climat",
    "date": "2026-06-18 09:05:00",
-   "category": "Gadgets et maison",
+   "category": "Électroménager et énergie",
    "tags": [
     "electromenager",
     "maison",
@@ -1959,7 +1959,7 @@
    "slug": "sauvegarder-donnees-connexion-chere",
    "title": "Sauvegarder ses données quand la connexion coûte cher",
    "date": "2024-12-26 09:00:00",
-   "category": "Culture numérique",
+   "category": "Données et compétences",
    "tags": [
     "sauvegarde",
     "culture-numerique",
@@ -2162,7 +2162,7 @@
    "slug": "trouver-bon-reparateur-ouagadougou",
    "title": "Trouver un bon réparateur à Ouagadougou : les questions qui départagent",
    "date": "2026-08-13 09:00:00",
-   "category": "Ouagadougou pratique",
+   "category": "Démarches et petit commerce",
    "tags": [
     "reparation",
     "ouagadougou",
@@ -2203,7 +2203,7 @@
    "slug": "utiliser-ia-sans-connexion-permanente",
    "title": "Utiliser l'IA quand la connexion est chère ou intermittente",
    "date": "2026-08-18 09:10:00",
-   "category": "Culture numérique",
+   "category": "Intelligence artificielle",
    "tags": [
     "intelligence-artificielle",
     "internet",
@@ -2243,7 +2243,7 @@
    "slug": "vendre-facebook-whatsapp-burkina",
    "title": "Vendre sur Facebook et WhatsApp : ce qui marche vraiment",
    "date": "2025-08-28 09:15:00",
-   "category": "Ouagadougou pratique",
+   "category": "Démarches et petit commerce",
    "tags": [
     "commerce",
     "whatsapp",
@@ -2325,7 +2325,7 @@
    "slug": "wifi-partage-dans-une-cour",
    "title": "Partager une connexion dans une cour : la méthode qui évite les disputes",
    "date": "2025-05-13 09:20:00",
-   "category": "Ouagadougou pratique",
+   "category": "Électricité et connexion",
    "tags": [
     "internet",
     "wi-fi",
@@ -2407,7 +2407,7 @@
    "slug": "windows-android-ios-mises-a-jour",
    "title": "Mises à jour : lesquelles font vraiment quelque chose",
    "date": "2025-01-02 09:15:00",
-   "category": "Culture numérique",
+   "category": "Données et compétences",
    "tags": [
     "mise-a-jour",
     "securite",

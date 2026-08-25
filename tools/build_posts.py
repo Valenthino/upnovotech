@@ -269,8 +269,11 @@ def check_internal_links(posts: list[dict]) -> None:
 
 
 def main() -> int:
+    # README.md est l'index genere du dossier, pas un article.
     paths = sorted(
-        os.path.join(SRC_DIR, name) for name in os.listdir(SRC_DIR) if name.endswith(".md")
+        os.path.join(SRC_DIR, name)
+        for name in os.listdir(SRC_DIR)
+        if name.endswith(".md") and name != "README.md"
     )
     posts = [parse(path) for path in paths]
 
