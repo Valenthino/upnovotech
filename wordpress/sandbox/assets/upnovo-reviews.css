@@ -1,0 +1,68 @@
+/**
+ * UpNovo Tech - avis clients.
+ */
+
+.upn-review-verified {
+	margin: 0 0 14px;
+	padding: 10px 14px;
+	border-radius: 8px;
+	background: var(--upn-success-soft, #E8F5EF);
+	color: var(--upn-success, #12764F);
+	font-size: 13.5px;
+	line-height: 1.45;
+}
+
+.upn-stars {
+	margin: 0 0 14px;
+}
+
+.upn-stars label {
+	display: block;
+	margin-bottom: 6px;
+	font-size: 14px;
+	font-weight: 500;
+	color: var(--upn-ink, #1B2437);
+}
+
+.upn-stars select {
+	width: 100%;
+	max-width: 280px;
+	min-height: 46px;
+	padding: 0 12px;
+	border: 1px solid var(--upn-line, #E6EAF0);
+	border-radius: 8px;
+	background: #fff;
+	font-size: 15px;
+}
+
+/* Une fiche sans avis ne montre pas une rangee d'etoiles vides : elle invite. */
+.upn-no-reviews,
+.woocommerce-noreviews {
+	margin: 0;
+	padding: 16px;
+	border: 1px dashed var(--upn-line, #E6EAF0);
+	border-radius: 8px;
+	color: var(--upn-muted, #6B7788);
+	font-size: 14px;
+	line-height: 1.55;
+}
+
+.upn-no-reviews strong,
+.woocommerce-noreviews strong {
+	display: block;
+	margin-bottom: 4px;
+	color: var(--upn-ink, #1B2437);
+}
+
+@media (max-width: 768.98px) {
+
+	.upn-review-verified,
+	.upn-no-reviews,
+.woocommerce-noreviews {
+		font-size: 13px;
+	}
+
+	.upn-stars select {
+		max-width: none;
+	}
+}

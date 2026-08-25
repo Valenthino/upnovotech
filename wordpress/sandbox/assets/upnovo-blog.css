@@ -1,0 +1,160 @@
+/**
+ * UpNovo Tech - articles du blog.
+ *
+ * Les articles servent à deux choses : être lus sur un téléphone en 3G, et
+ * amener quelqu'un jusqu'à une fiche produit. Cette feuille s'occupe de la
+ * première : mesure de ligne, respiration, et des encadrés qui se distinguent
+ * du corps de texte sans le hacher.
+ */
+
+/* WoodMart imprime la date de modification a cote de la date de publication.
+   Sur un article qui n'a pas ete remanie depuis sa parution, les deux sont
+   identiques : la ligne se lisait deux fois. */
+.wd-post-meta .wd-modified-date {
+	display: none;
+}
+
+/* La mesure de lecture : au-dela de 70 caracteres, l'oeil perd sa ligne. */
+.single-post .entry-content > *,
+.single-post .wd-entry-content > * {
+	max-width: 68ch;
+	margin-inline: auto;
+}
+
+.single-post .entry-content p,
+.single-post .wd-entry-content p {
+	line-height: 1.65;
+}
+
+.single-post .entry-content h2,
+.single-post .wd-entry-content h2 {
+	margin-top: 2em;
+	margin-bottom: .5em;
+	font-size: clamp(20px, 2.4vw, 26px);
+	line-height: 1.2;
+	color: var(--upn-ink, #1B2437);
+}
+
+.single-post .entry-content h3,
+.single-post .wd-entry-content h3 {
+	margin-top: 1.6em;
+	margin-bottom: .4em;
+	font-size: clamp(17px, 1.9vw, 20px);
+	line-height: 1.25;
+	color: var(--upn-ink, #1B2437);
+}
+
+.single-post .entry-content ul,
+.single-post .entry-content ol,
+.single-post .wd-entry-content ul,
+.single-post .wd-entry-content ol {
+	padding-inline-start: 1.3em;
+	line-height: 1.6;
+}
+
+.single-post .entry-content li,
+.single-post .wd-entry-content li {
+	margin-bottom: .45em;
+}
+
+/* Les liens vers nos produits et nos autres articles doivent se voir : c'est
+   la moitie de la raison d'etre de ces pages. */
+.single-post .entry-content a:not(.button),
+.single-post .wd-entry-content a:not(.button) {
+	color: var(--upn-accent, #1C61E7);
+	text-decoration: underline;
+	text-underline-offset: 2px;
+	text-decoration-thickness: 1px;
+}
+
+.single-post .entry-content a:not(.button):hover,
+.single-post .wd-entry-content a:not(.button):hover {
+	color: var(--upn-accent-dark, #164BB4);
+}
+
+/* L'encadre : une remarque qui merite d'etre vue sans casser la lecture. */
+.upn-callout {
+	position: relative;
+	padding: 14px 16px 14px 18px;
+	border-radius: 8px;
+	border-inline-start: 3px solid var(--upn-accent, #1C61E7);
+	background: var(--upn-accent-soft, #EAF1FF);
+	color: var(--upn-ink, #1B2437);
+	font-size: 15px;
+	line-height: 1.55;
+}
+
+.single-post .entry-content blockquote,
+.single-post .wd-entry-content blockquote {
+	margin-block: 1.6em;
+	padding: 4px 0 4px 18px;
+	border-inline-start: 3px solid var(--upn-line, #E6EAF0);
+	font-style: normal;
+	color: var(--upn-body, #414C61);
+}
+
+.single-post .entry-content blockquote p,
+.single-post .wd-entry-content blockquote p {
+	margin: 0;
+	font-size: 16px;
+}
+
+@media (max-width: 768.98px) {
+
+	.single-post .entry-content > *,
+	.single-post .wd-entry-content > * {
+		max-width: none;
+	}
+
+	.single-post .entry-content p,
+	.single-post .wd-entry-content p {
+		font-size: 15.5px;
+		line-height: 1.62;
+	}
+
+	.single-post .entry-content li,
+	.single-post .wd-entry-content li {
+		font-size: 15.5px;
+	}
+
+	.upn-callout {
+		font-size: 14.5px;
+		padding: 12px 14px 12px 15px;
+	}
+
+	/* Le titre de l'article et sa meta : compacts, sans banniere geante. */
+	.single-post .entry-title,
+	.single-post .wd-page-title .entry-title {
+		font-size: 23px;
+		line-height: 1.22;
+	}
+
+	.single-post .entry-meta,
+	.single-post .wd-post-meta {
+		font-size: 12.5px;
+	}
+
+	/* L'avatar de l'auteur ne dit rien au lecteur et vole une ligne. */
+	.single-post .wd-post-meta .author-avatar,
+	.single-post .entry-meta .avatar {
+		display: none;
+	}
+
+	/* Grille du blog : une colonne, cartes compactes. */
+	.blog-design-masonry .blog-post-loop,
+	.wd-blog-holder .blog-post-loop {
+		margin-bottom: 14px;
+	}
+
+	.wd-post-entry-content .entry-title,
+	.blog-post-loop .entry-title {
+		font-size: 16px;
+		line-height: 1.3;
+	}
+
+	.blog-post-loop .entry-content,
+	.wd-post-entry-content p {
+		font-size: 14px;
+		line-height: 1.5;
+	}
+}
