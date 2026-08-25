@@ -1,0 +1,444 @@
+/**
+ * UpNovo Tech - mise en forme editoriale du blog.
+ *
+ * Un article doit ressembler a un article : une entree qui situe le sujet, une
+ * colonne de lecture etroite, des respirations, et une sortie qui propose la
+ * suite. Le gabarit de WoodMart empile un titre, une categorie, un auteur, deux
+ * dates et un compteur de commentaires avant la premiere phrase : on lui
+ * substitue notre propre en-tete.
+ */
+
+:root {
+	--upn-article-measure: 40rem;
+	--upn-serif: Georgia, 'Times New Roman', serif;
+}
+
+/* ==========================================================================
+   1. Ce que le theme empile en double
+   ========================================================================== */
+
+.upn-article .wd-single-post-header,
+.upn-article .wd-post-meta,
+.upn-article .wd-modified-date,
+.upn-article .wd-post-cat,
+.upn-article .wd-post-reply,
+.upn-article .wd-single-post-header .wd-post-title {
+	display: none !important;
+}
+
+/* L'image mise en avant est reprise dans le corps, avec sa legende. */
+.upn-article .wd-single-post-images,
+.upn-article .post-single-page > .wd-post-img {
+	display: none;
+}
+
+/* ==========================================================================
+   2. En-tete d'article
+   ========================================================================== */
+
+.upn-article-head {
+	max-width: var(--upn-article-measure);
+	margin: 0 auto 28px;
+	padding-bottom: 22px;
+	border-bottom: 1px solid var(--upn-line, #E6EAF0);
+}
+
+.upn-article-kicker {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 7px;
+	margin-bottom: 14px;
+	font-size: 12.5px;
+	letter-spacing: .04em;
+	text-transform: uppercase;
+	color: var(--upn-muted, #6B7788);
+}
+
+.upn-article-kicker a {
+	color: var(--upn-accent, #1C61E7);
+	text-decoration: none;
+	font-weight: 600;
+}
+
+.upn-article-kicker a:hover {
+	text-decoration: underline;
+}
+
+.upn-article-kicker span {
+	color: var(--upn-line, #E6EAF0);
+}
+
+.upn-article-title {
+	margin: 0 0 14px;
+	font-size: clamp(28px, 4vw, 42px);
+	line-height: 1.12;
+	letter-spacing: -.015em;
+	font-weight: 600;
+	color: var(--upn-ink, #1B2437);
+}
+
+.upn-article-standfirst {
+	margin: 0 0 18px;
+	font-size: clamp(16px, 1.9vw, 19px);
+	line-height: 1.5;
+	color: var(--upn-body, #414C61);
+}
+
+.upn-article-meta {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 9px;
+	margin: 0;
+	font-size: 13px;
+	color: var(--upn-muted, #6B7788);
+}
+
+.upn-article-meta > span:first-child {
+	font-weight: 600;
+	color: var(--upn-ink, #1B2437);
+}
+
+/* ==========================================================================
+   3. Corps de l'article
+   ========================================================================== */
+
+.upn-article-body > * {
+	max-width: var(--upn-article-measure);
+	margin-inline: auto;
+}
+
+.upn-article-body p {
+	margin: 0 auto 1.15em;
+	font-size: 17px;
+	line-height: 1.68;
+	color: var(--upn-body, #414C61);
+}
+
+/* Le chapeau : premiere phrase en gras, un cran plus grand. */
+.upn-article-body > p:first-child {
+	font-size: 19px;
+	line-height: 1.55;
+	color: var(--upn-ink, #1B2437);
+}
+
+.upn-article-body > p:first-child strong {
+	font-weight: 600;
+}
+
+.upn-article-body h2 {
+	margin: 2.1em auto .5em;
+	font-size: clamp(21px, 2.5vw, 27px);
+	line-height: 1.2;
+	letter-spacing: -.01em;
+	font-weight: 600;
+	color: var(--upn-ink, #1B2437);
+}
+
+.upn-article-body h3 {
+	margin: 1.7em auto .4em;
+	font-size: clamp(17px, 1.9vw, 20px);
+	line-height: 1.28;
+	font-weight: 600;
+	color: var(--upn-ink, #1B2437);
+}
+
+.upn-article-body ul,
+.upn-article-body ol {
+	margin: 0 auto 1.3em;
+	padding-inline-start: 1.35em;
+}
+
+.upn-article-body li {
+	margin-bottom: .5em;
+	font-size: 17px;
+	line-height: 1.62;
+	color: var(--upn-body, #414C61);
+}
+
+.upn-article-body li::marker {
+	color: var(--upn-accent, #1C61E7);
+}
+
+/* Les liens du corps se voient : c'est la moitie de la raison d'etre de ces
+   pages. */
+.upn-article-body a:not(.button) {
+	color: var(--upn-accent, #1C61E7);
+	text-decoration: underline;
+	text-decoration-thickness: 1px;
+	text-underline-offset: 2.5px;
+	text-decoration-color: rgba(28, 97, 231, .35);
+}
+
+.upn-article-body a:not(.button):hover {
+	color: var(--upn-accent-dark, #164BB4);
+	text-decoration-color: currentColor;
+}
+
+/* Un lien sortant se signale discretement. */
+.upn-article-body a[target="_blank"]::after {
+	content: "↗";
+	display: inline-block;
+	margin-inline-start: 2px;
+	font-size: .78em;
+	vertical-align: baseline;
+	text-decoration: none;
+	opacity: .6;
+}
+
+/* ==========================================================================
+   4. Image, encadre, citation
+   ========================================================================== */
+
+.upn-article-body figure.upn-figure,
+.upn-article-body .wp-block-image {
+	margin: 2em auto;
+}
+
+.upn-article-body .wp-block-image img {
+	display: block;
+	width: 100%;
+	height: auto;
+	border-radius: 10px;
+}
+
+.upn-article-body figcaption,
+.upn-article-body .wp-element-caption {
+	margin-top: 9px;
+	font-size: 13.5px;
+	line-height: 1.5;
+	color: var(--upn-muted, #6B7788);
+	text-align: start;
+}
+
+.upn-callout {
+	margin: 1.8em auto;
+	padding: 16px 18px;
+	border: 0;
+	border-inline-start: 3px solid var(--upn-accent, #1C61E7);
+	border-radius: 0 8px 8px 0;
+	background: var(--upn-accent-soft, #EAF1FF);
+	color: var(--upn-ink, #1B2437);
+	font-size: 16px;
+	line-height: 1.58;
+}
+
+.upn-article-body blockquote {
+	margin: 1.9em auto;
+	padding: 2px 0 2px 20px;
+	border-inline-start: 3px solid var(--upn-line, #E6EAF0);
+}
+
+.upn-article-body blockquote p {
+	margin: 0;
+	font-family: var(--upn-serif);
+	font-size: 19px;
+	line-height: 1.5;
+	font-style: italic;
+	color: var(--upn-ink, #1B2437);
+}
+
+/* La section "Pour aller plus loin" ferme l'article sans le surcharger. */
+.upn-article-body ul {
+	list-style: none;
+	padding-inline-start: 0;
+}
+
+.upn-article-body ul li {
+	position: relative;
+	padding-inline-start: 20px;
+}
+
+.upn-article-body ul li::before {
+	content: "";
+	position: absolute;
+	inset-inline-start: 0;
+	top: .62em;
+	width: 7px;
+	height: 7px;
+	border-radius: 999px;
+	background: var(--upn-accent-soft, #EAF1FF);
+	border: 1.5px solid var(--upn-accent, #1C61E7);
+}
+
+/* ==========================================================================
+   5. Articles lies
+   ========================================================================== */
+
+.upn-related {
+	max-width: var(--upn-article-measure);
+	margin: 44px auto 0;
+	padding-top: 26px;
+	border-top: 1px solid var(--upn-line, #E6EAF0);
+}
+
+.upn-related__title {
+	margin: 0 0 16px;
+	font-size: 13px;
+	letter-spacing: .05em;
+	text-transform: uppercase;
+	color: var(--upn-muted, #6B7788);
+	font-weight: 600;
+}
+
+.upn-related__grid {
+	display: grid;
+	gap: 12px;
+}
+
+.upn-related__item {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	padding: 10px;
+	border: 1px solid var(--upn-line, #E6EAF0);
+	border-radius: 10px;
+	background: var(--upn-surface, #fff);
+	text-decoration: none;
+	transition: border-color .2s, transform .2s;
+}
+
+.upn-related__item:hover {
+	border-color: var(--upn-accent, #1C61E7);
+	transform: translateY(-2px);
+}
+
+.upn-related__thumb {
+	flex: 0 0 auto;
+	width: 68px;
+	height: 52px;
+	border-radius: 7px;
+	overflow: hidden;
+	background: var(--upn-panel, #F7F9FC);
+}
+
+.upn-related__thumb img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+}
+
+.upn-related__body {
+	display: flex;
+	flex-direction: column;
+	gap: 3px;
+	min-width: 0;
+}
+
+.upn-related__name {
+	font-size: 15px;
+	line-height: 1.35;
+	font-weight: 500;
+	color: var(--upn-ink, #1B2437);
+	display: -webkit-box;
+	-webkit-line-clamp: 2;
+	-webkit-box-orient: vertical;
+	overflow: hidden;
+}
+
+.upn-related__time {
+	font-size: 12.5px;
+	color: var(--upn-muted, #6B7788);
+}
+
+/* ==========================================================================
+   6. Liste du blog
+   ========================================================================== */
+
+.blog-post-loop .entry-title,
+.wd-post-entry-content .entry-title {
+	line-height: 1.28;
+	letter-spacing: -.005em;
+}
+
+.blog-post-loop .wd-post-cat a,
+.wd-post-entry-content .wd-post-cat a {
+	font-size: 11.5px;
+	letter-spacing: .04em;
+	text-transform: uppercase;
+	color: var(--upn-accent, #1C61E7);
+}
+
+/* WoodMart imprime la date de modification a cote de la date de publication.
+   Sur un article qui n'a pas ete remanie, les deux sont identiques. */
+.wd-post-meta .wd-modified-date {
+	display: none;
+}
+
+/* ==========================================================================
+   7. Telephone
+   ========================================================================== */
+
+@media (max-width: 768.98px) {
+
+	.upn-article-head {
+		margin-bottom: 22px;
+		padding-bottom: 18px;
+	}
+
+	.upn-article-kicker {
+		font-size: 11.5px;
+		gap: 6px;
+	}
+
+	.upn-article-title {
+		font-size: 25px;
+		line-height: 1.18;
+	}
+
+	.upn-article-standfirst {
+		font-size: 16px;
+	}
+
+	.upn-article-meta {
+		font-size: 12.5px;
+	}
+
+	.upn-article-body p,
+	.upn-article-body li {
+		font-size: 16px;
+		line-height: 1.65;
+	}
+
+	.upn-article-body > p:first-child {
+		font-size: 17.5px;
+	}
+
+	.upn-callout {
+		font-size: 15px;
+		padding: 14px 15px;
+	}
+
+	.upn-article-body blockquote p {
+		font-size: 17px;
+	}
+
+	.upn-related {
+		margin-top: 32px;
+	}
+
+	.upn-related__name {
+		font-size: 14px;
+	}
+}
+
+@media (min-width: 900px) {
+
+	.upn-related__grid {
+		grid-template-columns: repeat(3, 1fr);
+	}
+
+	.upn-related__item {
+		flex-direction: column;
+		align-items: stretch;
+		gap: 10px;
+		padding: 10px;
+	}
+
+	.upn-related__thumb {
+		width: 100%;
+		height: 108px;
+	}
+}
