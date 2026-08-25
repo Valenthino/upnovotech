@@ -2,10 +2,13 @@
 /**
  * Publication des articles du blog Up Novo Tech depuis exports/blog-bundle.json.
  *
- * Le fichier JSON est televerse dans wp-content/uploads/upnovo-blog/blog-bundle.json,
- * puis ce script est execute cote WordPress. Il cree ou met a jour chaque article
- * en se basant sur le slug, applique la date de publication, la categorie, les
- * etiquettes, l'image mise en avant et les metadonnees Yoast.
+ * Le bundle JSON est produit par tools/build_posts.py puis versionne dans le
+ * depot. WordPress le recupere directement sur GitHub, ce qui evite d'avoir a
+ * televerser quoi que ce soit : le depot reste la seule source de verite.
+ *
+ * Le script cree ou met a jour chaque article en se basant sur le slug, applique
+ * la date de publication, la categorie, les etiquettes, l'image mise en avant et
+ * les metadonnees Yoast.
  *
  * Idempotent : relancer le script met a jour les articles existants sans doublon.
  */
@@ -128,4 +131,33 @@ function upnovo_publish_blog_bundle( $bundle_path, $dry_run = false ) {
 	}
 
 	return $report;
+}
+
+/**
+ * Recupere le bundle publie sur GitHub puis lance l'import.
+ *
+ * @param string $url     URL brute du fichier blog-bundle.json.
+ * @param bool   $dry_run Si vrai, rien n'est ecrit en base.
+ * @return array Rapport d'execution.
+ */
+function upnovo_publish_blog_bundle_from_url( $url, $dry_run = false ) {
+	$response = wp_remote_get( $url, array( 'timeout' => 60 ) );
+
+	if ( is_wp_error( $response ) ) {
+		return array( 'error' => $response->get_error_message() );
+	}
+
+	if ( 200 !== (int) wp_remote_retrieve_response_code( $response ) ) {
+		return array( 'error' => 'HTTP ' . wp_remote_retrieve_response_code( $response ) . ' sur ' . $url );
+	}
+
+	$cache_dir = WP_CONTENT_DIR . '/uploads/upnovo-blog';
+	if ( ! is_dir( $cache_dir ) ) {
+		wp_mkdir_p( $cache_dir );
+	}
+
+	$cache_file = $cache_dir . '/blog-bundle.json';
+	file_put_contents( $cache_file, wp_remote_retrieve_body( $response ) );
+
+	return upnovo_publish_blog_bundle( $cache_file, $dry_run );
 }
